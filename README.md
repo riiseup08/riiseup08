@@ -12,10 +12,6 @@
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 </p>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=riiseup08&style=flat-square&color=blue" alt="profile views" />
-</p>
-
 </div>
 
 ---
@@ -50,6 +46,9 @@ Python dashboard project for restaurant analytics and operations.
 
 ### 🧠 RAG_Streamlit
 A Streamlit-based retrieval-augmented generation application.
+
+### 🧩 Model-Relative-Semantic-Filesystems
+A RAG-related project focused on semantic file organization and retrieval workflows, and available on PyPI.
 
 ### 📦 Extract_Transform_Load_NY_Taxi
 An ETL project focused on working with NY Taxi datasets.
@@ -86,6 +85,7 @@ A TypeScript-based portfolio project.
 - Data applications
 - AI product experiments
 - Streamlit tools
+- RAG systems
 - Dashboard interfaces
 - Lightweight business tools
 - Web experiences with clean UI
